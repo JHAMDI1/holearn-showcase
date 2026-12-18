@@ -1,42 +1,41 @@
-# HOlearn | Product Showcase
+<p align="center"><img src="assets/icon.png" alt="HOlearn official application icon" width="128"/></p>
 
-**Arabic-first educational technology for Tunisian families.**
+<h1 align="center">HOlearn — Intelligent learning</h1>
+<p align="center"><strong>EdTech · Arabic-first · MVP deployed</strong></p>
+<p align="center"><a href="https://holearn-full.vercel.app/">Explore the MVP</a> · <a href="https://hointelligence.tn/">HO Intelligence</a> · <a href="https://github.com/JHAMDI1">Portfolio</a></p>
 
-[Explore the functional prototype](https://holearn-full.vercel.app/) · [HO Intelligence](https://hointelligence.tn/)
+## Product overview
 
-## The challenge
+HOlearn is an Arabic-first educational web application for Tunisian families. The initial MVP focuses on seventh-grade mathematics and gives students a place to revise and practice, while parents can follow progress and oversee learning assistance.
 
-Students need a way to revise school subjects, practice independently and receive appropriate help, while parents need visibility into their children's progress.
+## The experience
 
-HOlearn explores how interactive educational content and carefully controlled AI assistance can support that experience in Arabic.
-
-## Product experience
-
-| Student | Parent |
+| Student experience | Parent experience |
 | --- | --- |
-| Arabic RTL learning interface | Dedicated parent workspace |
-| Interactive mathematics lessons and exercises | Learning history and progress monitoring |
-| Progressive guidance | Parental oversight of AI-assisted workflows |
+| Arabic right-to-left interface | Dedicated parent workspace |
+| Lessons, practice and geometry exercises | Learning history and progress monitoring |
+| Progressive assistance | Parent-controlled AI-assisted workflows |
 
-The initial prototype focuses on seventh-grade mathematics in Tunisia. The public homepage presents the product; family features may require an authorized account.
+**Live experience:** [Public product homepage](https://holearn-full.vercel.app/). Student and parent functionality requires authorized family access.
 
-## Engineering case study
+## Engineering
 
-| Layer | Technologies |
+| Layer | Technology |
 | --- | --- |
-| Web experience | Next.js, React, TypeScript |
-| Data and backend | Convex |
-| Identity | Clerk |
+| Frontend | Next.js, React, TypeScript |
+| Backend | Convex |
+| Authentication | Clerk |
 | Hosting | Vercel |
-
-The prototype combines a responsive web experience, structured learning content, interactive practice, role-based workflows and a backend designed to support future expansion to more subjects and grade levels. AI assistance remains subject to parental controls and applicable evaluation and privacy requirements.
+| Product design | Arabic RTL, role-based access, progressive guidance |
 
 ## Milestone
 
-**December 2026 — Functional prototype available online.** This is a demonstration milestone, not a claim of commercial release, validated learning outcomes or production-scale adoption.
+**December 2026 — deployed MVP.** The current scope is mathematics for seventh grade. It is not a certified commercial release or a claim of proven learning outcomes.
 
-## About this repository
+## Visual evidence
 
-This is a documentation-only product showcase by HO Intelligence. It intentionally excludes proprietary source code, configuration, credentials, private datasets and family information. No open-source license is granted for the application.
+The icon above is the official asset from the live site. The public homepage provides a direct look at the real product. Screenshots of authenticated experiences are reserved for a verified demonstration household without real children's information.
 
-[Visit HOlearn](https://holearn-full.vercel.app/)
+## About this showcase
+
+A documentation-only product showcase from HO Intelligence. No proprietary source code, configuration files, credentials, child records or confidential datasets are included.
