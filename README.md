@@ -4,6 +4,10 @@
 <p align="center"><strong>EdTech · Arabic-first · MVP deployed</strong></p>
 <p align="center"><a href="https://holearn-full.vercel.app/">Explore the MVP</a> · <a href="https://hointelligence.tn/">HO Intelligence</a> · <a href="https://github.com/JHAMDI1">Portfolio</a></p>
 
+![HOlearn public landing page in Arabic for seventh-grade mathematics](assets/landing-page.webp)
+
+*Public [landing page](https://holearn-full.vercel.app/), captured on 19 December 2026.*
+
 ## Product overview
 
 HOlearn is an Arabic-first educational web application for Tunisian families. The initial MVP focuses on seventh-grade mathematics and gives students a place to revise and practice, while parents can follow progress and oversee learning assistance.
